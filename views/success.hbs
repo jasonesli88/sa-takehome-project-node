@@ -1,0 +1,21 @@
+<main>
+  <div class="mt-40 text-center {{#if paymentIntentId}}text-success{{/if}}">
+    <h1>
+      {{#if paymentIntentId}}
+        <i class="far fa-check-circle"></i>
+        Success!
+      {{else}}
+        Payment not confirmed
+      {{/if}}
+    </h1>
+  </div>
+  <div class="mt-40 text-center">
+    <div class="mt-20 text-center text-secondary border-placeholder">
+      {{#if paymentIntentId}}
+        {{paymentIntentId}}
+      {{else}}
+        We could not confirm this payment in this browser.
+      {{/if}}
+    </div>
+  </div>
+</main>
